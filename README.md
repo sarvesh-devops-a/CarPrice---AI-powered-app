@@ -33,7 +33,7 @@ I built this project to learn how to create an end-to-end ML project using Flask
 ### Challenges I Faced
 - Understanding how to convert categorical data (Fuel Type, Transmission) into numbers
 - Choosing the right model (I tried Linear Regression first, then used Random Forest)
-- Deploying the project on Render for the first time
+- Deploying the project on Render for the fist time
 
 ### Live Demo
 [Click here to try the app](https://car-price-prediction-app-00au.onrender.com)
