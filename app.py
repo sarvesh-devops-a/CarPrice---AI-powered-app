@@ -11,7 +11,7 @@ import re
 # PAGE CONFIG
 # -----------------------------
 st.set_page_config(
-    page_title="AutoValue AI",
+    page_title="CarPrice AI",
     page_icon="🚗",
     layout="wide"
 )
@@ -117,7 +117,7 @@ def format_rupees(value):
 # -----------------------------
 # SIDEBAR
 # -----------------------------
-st.sidebar.title("🚗 AutoValue AI")
+st.sidebar.title("🚗 CarPrice AI")
 
 page = st.sidebar.radio(
     "Navigation",
@@ -134,7 +134,7 @@ st.sidebar.caption(
 # -----------------------------
 if page == "Overview":
 
-    st.title("AutoValue AI")
+    st.title("CarPrice AI")
     st.subheader("Used Car Market Intelligence")
 
     st.write(
