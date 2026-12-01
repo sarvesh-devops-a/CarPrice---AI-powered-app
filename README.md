@@ -131,6 +131,20 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+### Add Dataset
+
+**Important:** The dataset is not included in the repository due to size.
+
+**Option 1:** If you have the CarDekho dataset:
+```bash
+# Place the CSV file in the data directory
+# File should be named: data/cars.csv
+```
+
+**Option 2:** Use your own dataset:
+- Must have the same 13 columns (see data/README.md)
+- Place as `data/cars.csv`
+
 ### Training the Model
 
 ```bash
@@ -148,6 +162,11 @@ Train R² Score: 0.9890
 Test R² Score: 0.9698
 Model saved successfully!
 ```
+
+This will generate 3 model files in `models/` directory:
+- car_price_model.pkl (~37 MB)
+- label_encoders.pkl (~1 KB)
+- feature_columns.pkl (~1 KB)
 
 ### Running the Application
 
